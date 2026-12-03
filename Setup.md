@@ -1,43 +1,36 @@
 # Setup
 
-## 1. Clone & install
+## 1. Install
 
 ```bash
+git clone https://github.com/iluisgm/MarketAssistant-TLGRAM.git
+cd MarketAssistant-TLGRAM
 pip install -r requirements.txt
 ```
 
 ## 2. Create your Telegram bot
 
-1. Open Telegram → search **@BotFather**
-2. Send `/newbot` → follow the steps → copy the **token**
+1. In Telegram, open [@BotFather](https://t.me/BotFather).
+2. Send `/newbot`, follow the steps, and copy the token.
 
 ## 3. Configure
 
 ```bash
 cp .env.example .env
-# Edit .env and paste your token
 ```
 
-`.env.example` expects:
-
-```
-TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
-TRADOVATE_USER=your_tradovate_username
-TRADOVATE_PASS=your_tradovate_password
-```
+Paste the token into `TELEGRAM_BOT_TOKEN`. That's the only value the bot uses today; the Tradovate lines in `.env.example` are placeholders for a possible live data feed and can stay as they are.
 
 ## 4. Run
 
 ```bash
-export TELEGRAM_BOT_TOKEN="your_token_here"
 python bot.py
 ```
 
+Then send `/start` to your bot from the chat that should get alerts.
+
 ## Notes
 
-- Uses **Yahoo Finance** by default (free, no API key needed)
-- Futures data may have a slight delay (~15 min outside RTH)
-- For live RTH data, consider upgrading to the **Tradovate API** or **Rithmic**
-- Run 24/7 on a VPS (DigitalOcean, AWS EC2, etc.) for continuous monitoring
-
-Never commit your `.env`, `chat_ids.json`, or any file containing a real token/password — they're excluded via `.gitignore` for a reason.
+- Data comes from Yahoo Finance: free, no key, but it can lag by a few minutes.
+- The bot only works while it's running, so keep it on a machine that stays on.
+- Never commit `.env` or `chat_ids.json`. Both are in `.gitignore`.

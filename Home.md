@@ -1,10 +1,10 @@
-Welcome to the MarketAssistant-TLGRAM wiki!
+Welcome to the MarketAssistant-TLGRAM wiki.
 
-Real-time Telegram bot for **MES** and **MNQ** futures. Sends chart images and alerts when price hits pivot levels.
+A Telegram bot for micro futures traders. It watches MES and MNQ, alerts when price comes within half a point of a pivot level or VWAP, draws charts with every level marked, and sends a pre-market report and bell reminders on weekdays. Bot messages are in Spanish.
 
 ## Pages
 
-- [Setup](Setup) — install, configure, and run the bot
-- [Commands](Commands) — full command reference
-- [Alerts](Alerts) — how real-time pivot alerts work
-- [Architecture](Architecture) — file structure and what each module does
+- [Setup](Setup): install, configure and run the bot
+- [Commands](Commands): every command the bot answers
+- [Alerts](Alerts): level alerts and the scheduled messages
+- [Architecture](Architecture): what each file does

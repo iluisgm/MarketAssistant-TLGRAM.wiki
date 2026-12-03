@@ -1,16 +1,16 @@
 # Commands
 
-| Command | Description |
+| Command | What it does |
 |---|---|
-| `/start` | Activate bot & enable alerts |
-| `/stop` | Pause price alerts |
-| `/chart MNQ 5M` | Chart image with pivot levels |
-| `/chart MES 1H` | Chart image (1H timeframe) |
-| `/pivots MNQ` | Show all 7 pivot levels |
-| `/levels MES` | Price vs levels with marker |
-| `/symbols` | List symbols & timeframes |
+| `/start` | Subscribe this chat to alerts and scheduled messages |
+| `/stop` | Pause alerts for this chat |
+| `/chart MNQ 5M` | Chart image with pivots, prior-day levels, Fibonacci extensions, VWAP and volume |
+| `/premarket` | Pre-market report now (it also arrives on its own at 7:00 AM ET on weekdays) |
+| `/volatility` | VIX and VXN snapshot |
+| `/symbols` | Symbols and timeframes available |
+| `/help` | Command list |
 
-**Timeframes:** `5M` `15M` `1H` `4H` `1D`
-**Symbols:** `MES` `MNQ`
+**Chart symbols:** `MES` `MNQ` `RTY` `MYM` `MCL`
+**Chart timeframes:** `2M` `5M` `15M` `1H` `4H` `1D`
 
-See [Alerts](Alerts) for how `/start` behaves once active.
+Level alerts only cover `MES` and `MNQ`. See [Alerts](Alerts).
